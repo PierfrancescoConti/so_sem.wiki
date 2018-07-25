@@ -12,8 +12,8 @@ Progetto universitario per l'esame di Sistemi Operativi con lo scopo di:
 L'applicazione richiede la struttura base di DisastrOS.
 Una volta clonata la repo github in una directory bisognerà:
 
-entrare nella cartella so_sem e in base al test che si vuole effettuare cambiare il makefile
-attualmente in uso.
+    Entrare nella cartella so_sem e in base al test che si vuole effettuare cambiare
+    il makefile attualmente in uso.
 
 ## Esecuzione
 $ make (per il relativo makefile)
