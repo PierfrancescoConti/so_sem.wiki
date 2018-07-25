@@ -33,10 +33,11 @@ E' bene notare che un semaforo binario (solo 0 e 1 ammessi dal
 contatore) costituisce effettivamente un mutex e può essere utilizzato
 come tale se il sistema non fornisce quest'ultimi. Comunque, in generale,
 un semaforo può spaziare in un definito range di valori. Essi sono quindi
-molto utilizzati per regolare l'accesso a delle risorse (wait per richedere
+utilizzati per regolare l'accesso a delle risorse (wait per richedere
 una risorsa e signal quando rilasciata/creata) o per sincronizzare processi.
 
 ### Fixed Size Message Queue
 Una coda di messaggi a dimensione fissa è una struttura dati che, tramite l'utilizzo
 di semafori generici, garantisce lo scambio la sincronizzazione e mutua esclusione per
 lo scambio di messaggi tra processi.
+la sincronizzazione viene garantita nella fase di pushBack e popFront.
